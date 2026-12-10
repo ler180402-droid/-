@@ -1713,7 +1713,7 @@ const portfolio = {
     },
     {
       "id": "maido",
-      "title": "TT × 麦冬冬",
+      "title": "麦冬冬暖木童语系列新品",
       "tag": "主题活动 · 跨店应用",
       "desc": "把麦冬冬的森林主题延展到深圳大悦城与广州正佳门店，从门头包边、角色布景到一日店长与互动活动物料。",
       "images": [
@@ -1742,8 +1742,8 @@ const portfolio = {
           "stage": "效果图"
         },
         {
-          "src": "assets/maido/shenzhen-event-on-site.webp",
-          "thumb": "assets/maido/shenzhen-event-on-site.webp",
+          "src": "assets/maido/shenzhen-event-on-site-clean.webp",
+          "thumb": "assets/maido/shenzhen-event-on-site-clean.webp",
           "label": "深圳大悦城 · 一日店长现场",
           "w": 1280,
           "h": 1707,
@@ -1763,14 +1763,6 @@ const portfolio = {
           "label": "深圳入口装置与打卡物料",
           "w": 975,
           "h": 614,
-          "stage": "设计稿"
-        },
-        {
-          "src": "assets/maido/shenzhen-header-screen.webp",
-          "thumb": "assets/maido/shenzhen-header-screen-preview.webp",
-          "label": "门头屏幕画面",
-          "w": 1600,
-          "h": 300,
           "stage": "设计稿"
         },
         {
@@ -1822,8 +1814,8 @@ const portfolio = {
           "stage": "设计稿"
         },
         {
-          "src": "assets/maido/display-on-site.webp",
-          "thumb": "assets/maido/display-on-site.webp",
+          "src": "assets/maido/display-on-site-clean.webp",
+          "thumb": "assets/maido/display-on-site-clean.webp",
           "label": "主题陈列实拍",
           "w": 1280,
           "h": 1707,
