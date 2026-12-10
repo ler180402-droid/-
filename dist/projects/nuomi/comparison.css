@@ -1,0 +1,150 @@
+.nuomi-intro {
+  display: grid;
+  gap: clamp(20px, 3vw, 40px);
+  padding-block: 30px 44px;
+}
+
+.nuomi-intro .artwork {
+  padding: clamp(7px, 1.3vw, 14px);
+  border: 1px solid #eadfe9;
+  border-radius: 18px;
+  background: #f7eff6;
+}
+
+.nuomi-intro .artwork-open {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.nuomi-gallery-head {
+  margin: 0;
+  padding: 24px 0 20px;
+  border-top: 1px solid var(--line);
+}
+
+.nuomi-chapter {
+  padding: 22px 0 34px;
+  border-top: 1px solid var(--line);
+}
+
+.nuomi-chapter h3 {
+  margin: 0 0 18px;
+  font-size: clamp(1.28rem, 2.3vw, 1.75rem);
+  line-height: 1.3;
+}
+
+.nuomi-pair {
+  padding: clamp(14px, 2.3vw, 25px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--white);
+}
+
+.nuomi-pair + .nuomi-pair {
+  margin-top: 16px;
+}
+
+.nuomi-pair h4 {
+  margin: 0 0 11px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.nuomi-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(14px, 2vw, 26px);
+}
+
+.nuomi-design-stack {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.nuomi-design-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.nuomi-design-grid .nuomi-wide-art {
+  grid-column: 1 / -1;
+}
+
+.nuomi-comparison .artwork-open {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  height: clamp(250px, 32vw, 430px);
+  padding: 10px;
+  border-radius: 12px;
+  background: #f2f3f8;
+}
+
+.nuomi-comparison > .artwork:nth-child(even) .artwork-open {
+  background: #f9f0f6;
+}
+
+.nuomi-comparison .artwork-open img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.nuomi-comparison .nuomi-wide-art .artwork-open {
+  height: auto;
+}
+
+.nuomi-comparison .nuomi-wide-art img {
+  height: auto;
+}
+
+.nuomi-comparison .nuomi-design-grid .artwork-open {
+  height: auto;
+}
+
+.nuomi-comparison .nuomi-design-grid img {
+  height: auto;
+  max-height: 310px;
+}
+
+.nuomi-comparison .nuomi-small-art img {
+  max-width: 175px;
+}
+
+.nuomi-image-type {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--blue-dark);
+  font-size: .875rem;
+  font-weight: 720;
+}
+
+.nuomi-case .artwork figcaption strong {
+  font-size: 1rem;
+}
+
+.nuomi-case .artwork figcaption p {
+  font-size: .9375rem;
+}
+
+@media (max-width: 640px) {
+  .nuomi-intro {
+    padding-block: 20px 26px;
+  }
+
+  .nuomi-comparison {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nuomi-comparison .artwork-open {
+    height: auto;
+    padding: 5px;
+  }
+
+  .nuomi-comparison .artwork-open img {
+    height: auto;
+    max-height: 390px;
+  }
+}
