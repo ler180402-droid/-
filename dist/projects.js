@@ -13,43 +13,43 @@ const portfolio = {
           "desc": "建立全国暑期促销的统一视觉体系。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-170.jpeg",
-              "thumb": "/case-assets/work/pdf-170.jpeg",
+              "src": "case-assets/work/pdf-170.jpeg",
+              "thumb": "case-assets/work/pdf-170.jpeg",
               "label": "全国活动主 KV",
               "w": 902,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-171.jpeg",
-              "thumb": "/case-assets/work/pdf-171.jpeg",
+              "src": "case-assets/work/pdf-171.jpeg",
+              "thumb": "case-assets/work/pdf-171.jpeg",
               "label": "小程序活动弹窗",
               "w": 1080,
               "h": 2340
             },
             {
-              "src": "/case-assets/work/pdf-174.jpeg",
-              "thumb": "/case-assets/work/pdf-174.jpeg",
+              "src": "case-assets/work/pdf-174.jpeg",
+              "thumb": "case-assets/work/pdf-174.jpeg",
               "label": "门店活动陈列",
               "w": 1280,
               "h": 960
             },
             {
-              "src": "/case-assets/work/pdf-176.jpeg",
-              "thumb": "/case-assets/work/pdf-176.jpeg",
+              "src": "case-assets/work/pdf-176.jpeg",
+              "thumb": "case-assets/work/pdf-176.jpeg",
               "label": "门店立牌实拍",
               "w": 960,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-177.png",
-              "thumb": "/case-assets/work/pdf-177.png",
+              "src": "case-assets/work/pdf-177.png",
+              "thumb": "case-assets/work/pdf-177.png",
               "label": "门店氛围物料设计稿",
               "w": 947,
               "h": 508
             },
             {
-              "src": "/case-assets/work/pdf-249.jpeg",
-              "thumb": "/case-assets/work/pdf-249-preview.webp",
+              "src": "case-assets/work/pdf-249.jpeg",
+              "thumb": "case-assets/work/pdf-249-preview.webp",
               "label": "暑期活动",
               "w": 679,
               "h": 950
@@ -66,7 +66,7 @@ const portfolio = {
               "以开心卡字标和高对比权益区建立核心版式，按各渠道阅读距离调整信息层级。"
             ]
           ],
-          "caseUrl": "/projects/summer-card/"
+          "caseUrl": "projects/summer-card/"
         },
         {
           "id": "fortune",
@@ -75,29 +75,29 @@ const portfolio = {
           "desc": "以签条与签筒建立全国活动的视觉识别。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-161.jpeg",
-              "thumb": "/case-assets/work/pdf-161.jpeg",
+              "src": "case-assets/work/pdf-161.jpeg",
+              "thumb": "case-assets/work/pdf-161.jpeg",
               "label": "全国活动主 KV",
               "w": 838,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-162.jpeg",
-              "thumb": "/case-assets/work/pdf-162.jpeg",
+              "src": "case-assets/work/pdf-162.jpeg",
+              "thumb": "case-assets/work/pdf-162.jpeg",
               "label": "小红书推广海报",
               "w": 957,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-163.jpeg",
-              "thumb": "/case-assets/work/pdf-163.jpeg",
+              "src": "case-assets/work/pdf-163.jpeg",
+              "thumb": "case-assets/work/pdf-163.jpeg",
               "label": "线下签筒物料",
               "w": 960,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-166.jpeg",
-              "thumb": "/case-assets/work/pdf-166.jpeg",
+              "src": "case-assets/work/pdf-166.jpeg",
+              "thumb": "case-assets/work/pdf-166.jpeg",
               "label": "线下物料实拍",
               "w": 1080,
               "h": 1440
@@ -114,7 +114,7 @@ const portfolio = {
               "将签条和祝语设为视觉核心。线上以海报呈现抽签规则，门店以实物签筒承接互动。"
             ]
           ],
-          "caseUrl": "/projects/good-fortune/"
+          "caseUrl": "projects/good-fortune/"
         },
         {
           "id": "school",
@@ -123,29 +123,29 @@ const portfolio = {
           "desc": "围绕开学季折扣与商品组合，统一活动主视觉和门店物料。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1066.jpeg",
-              "thumb": "/case-assets/work/pdf-1066.jpeg",
+              "src": "case-assets/work/pdf-1066.jpeg",
+              "thumb": "case-assets/work/pdf-1066.jpeg",
               "label": "开学季活动主视觉",
               "w": 685,
               "h": 972
             },
             {
-              "src": "/case-assets/work/pdf-1069.jpeg",
-              "thumb": "/case-assets/work/pdf-1069-preview.webp",
+              "src": "case-assets/work/pdf-1069.jpeg",
+              "thumb": "case-assets/work/pdf-1069-preview.webp",
               "label": "开学季活动长图",
               "w": 92,
               "h": 129
             },
             {
-              "src": "/case-assets/work/pdf-1070.jpeg",
-              "thumb": "/case-assets/work/pdf-1070.jpeg",
+              "src": "case-assets/work/pdf-1070.jpeg",
+              "thumb": "case-assets/work/pdf-1070.jpeg",
               "label": "安迪板正反面",
               "w": 853,
               "h": 666
             },
             {
-              "src": "/case-assets/work/pdf-1071.jpeg",
-              "thumb": "/case-assets/work/pdf-1071.jpeg",
+              "src": "case-assets/work/pdf-1071.jpeg",
+              "thumb": "case-assets/work/pdf-1071.jpeg",
               "label": "门店跳跳卡",
               "w": 945,
               "h": 945
@@ -162,7 +162,7 @@ const portfolio = {
               "主画面建立开学季视觉识别，再按阅读距离调整折扣、商品与规则的层级。"
             ]
           ],
-          "caseUrl": "/projects/back-to-school/"
+          "caseUrl": "projects/back-to-school/"
         }
       ],
       "deck": true
@@ -180,22 +180,22 @@ const portfolio = {
           "tag": "2025 · 地域活动主 KV / 民族元素 / 门店活动物料",
           "images": [
             {
-              "src": "/case-assets/work/pdf-213.png",
-              "thumb": "/case-assets/work/pdf-213.png",
+              "src": "case-assets/work/pdf-213.png",
+              "thumb": "case-assets/work/pdf-213.png",
               "label": "贵州八月八主 KV",
               "w": 722,
               "h": 1023
             },
             {
-              "src": "/case-assets/work/pdf-214.jpeg",
-              "thumb": "/case-assets/work/pdf-214.jpeg",
+              "src": "case-assets/work/pdf-214.jpeg",
+              "thumb": "case-assets/work/pdf-214.jpeg",
               "label": "门店活动展陈实拍",
               "w": 1058,
               "h": 1228
             },
             {
-              "src": "/case-assets/work/pdf-215.jpeg",
-              "thumb": "/case-assets/work/pdf-215.jpeg",
+              "src": "case-assets/work/pdf-215.jpeg",
+              "thumb": "case-assets/work/pdf-215.jpeg",
               "label": "现场互动物料实拍",
               "w": 1191,
               "h": 1079
@@ -218,7 +218,7 @@ const portfolio = {
               "保留具有辨识度的建筑与民族纹样，明确标题、参与信息与装饰层级。"
             ]
           ],
-          "caseUrl": "/projects/guizhou-august/"
+          "caseUrl": "projects/guizhou-august/"
         },
         {
           "id": "water",
@@ -227,99 +227,99 @@ const portfolio = {
           "desc": "从区域推文延展到双店型活动视觉与门店终端。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1091.jpeg",
-              "thumb": "/case-assets/work/pdf-1091.jpeg",
+              "src": "case-assets/work/pdf-1091.jpeg",
+              "thumb": "case-assets/work/pdf-1091.jpeg",
               "label": "主题店主画面",
               "w": 611,
               "h": 817
             },
             {
-              "src": "/case-assets/work/pdf-1092.jpeg",
-              "thumb": "/case-assets/work/pdf-1092.jpeg",
+              "src": "case-assets/work/pdf-1092.jpeg",
+              "thumb": "case-assets/work/pdf-1092.jpeg",
               "label": "常规店主画面",
               "w": 611,
               "h": 817
             },
             {
-              "src": "/case-assets/work/pdf-239.jpeg",
-              "thumb": "/case-assets/work/pdf-239-preview.webp",
+              "src": "case-assets/work/pdf-239.jpeg",
+              "thumb": "case-assets/work/pdf-239-preview.webp",
               "label": "2025 区域活动推文",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-1096.jpeg",
-              "thumb": "/case-assets/work/pdf-1096-preview.webp",
+              "src": "case-assets/work/pdf-1096.jpeg",
+              "thumb": "case-assets/work/pdf-1096-preview.webp",
               "label": "2026 活动推文长图",
               "w": 75,
               "h": 105
             },
             {
-              "src": "/case-assets/work/pdf-1090.jpeg",
-              "thumb": "/case-assets/work/pdf-1090.jpeg",
+              "src": "case-assets/work/pdf-1090.jpeg",
+              "thumb": "case-assets/work/pdf-1090.jpeg",
               "label": "2026 推文封面",
               "w": 573,
               "h": 817
             },
             {
-              "src": "/case-assets/work/pdf-1097.jpeg",
-              "thumb": "/case-assets/work/pdf-1097-preview.webp",
+              "src": "case-assets/work/pdf-1097.jpeg",
+              "thumb": "case-assets/work/pdf-1097-preview.webp",
               "label": "主题店落地页",
               "w": 219,
               "h": 307
             },
             {
-              "src": "/case-assets/work/pdf-1098.jpeg",
-              "thumb": "/case-assets/work/pdf-1098.jpeg",
+              "src": "case-assets/work/pdf-1098.jpeg",
+              "thumb": "case-assets/work/pdf-1098.jpeg",
               "label": "常规店落地页",
               "w": 269,
               "h": 685
             },
             {
-              "src": "/case-assets/work/pdf-1099.jpeg",
-              "thumb": "/case-assets/work/pdf-1099.jpeg",
+              "src": "case-assets/work/pdf-1099.jpeg",
+              "thumb": "case-assets/work/pdf-1099.jpeg",
               "label": "常规店朋友圈",
               "w": 385,
               "h": 685
             },
             {
-              "src": "/case-assets/work/pdf-1102.jpeg",
-              "thumb": "/case-assets/work/pdf-1102.jpeg",
+              "src": "case-assets/work/pdf-1102.jpeg",
+              "thumb": "case-assets/work/pdf-1102.jpeg",
               "label": "主题店横屏信发",
               "w": 533,
               "h": 299
             },
             {
-              "src": "/case-assets/work/pdf-1103.jpeg",
-              "thumb": "/case-assets/work/pdf-1103.jpeg",
+              "src": "case-assets/work/pdf-1103.jpeg",
+              "thumb": "case-assets/work/pdf-1103.jpeg",
               "label": "常规店横屏信发",
               "w": 533,
               "h": 299
             },
             {
-              "src": "/case-assets/work/pdf-1104.jpeg",
-              "thumb": "/case-assets/work/pdf-1104.jpeg",
+              "src": "case-assets/work/pdf-1104.jpeg",
+              "thumb": "case-assets/work/pdf-1104.jpeg",
               "label": "新版客显",
               "w": 474,
               "h": 299
             },
             {
-              "src": "/case-assets/work/pdf-1105.jpeg",
-              "thumb": "/case-assets/work/pdf-1105.jpeg",
+              "src": "case-assets/work/pdf-1105.jpeg",
+              "thumb": "case-assets/work/pdf-1105.jpeg",
               "label": "新版收银屏",
               "w": 299,
               "h": 299
             },
             {
-              "src": "/case-assets/work/pdf-1106.jpeg",
-              "thumb": "/case-assets/work/pdf-1106.jpeg",
+              "src": "case-assets/work/pdf-1106.jpeg",
+              "thumb": "case-assets/work/pdf-1106.jpeg",
               "label": "线下抽奖箱",
               "w": 510,
               "h": 465
             },
             {
-              "src": "/case-assets/work/pdf-1107.jpeg",
-              "thumb": "/case-assets/work/pdf-1107.jpeg",
+              "src": "case-assets/work/pdf-1107.jpeg",
+              "thumb": "case-assets/work/pdf-1107.jpeg",
               "label": "朋友圈宣传图",
               "w": 382,
               "h": 679
@@ -336,7 +336,7 @@ const portfolio = {
               "统一节庆画面，分别编排有赠品和无赠品版本，再按屏幕比例调整说明和入口。"
             ]
           ],
-          "caseUrl": "/projects/yunnan-water-festival/"
+          "caseUrl": "projects/yunnan-water-festival/"
         },
         {
           "id": "guangzhou-games",
@@ -345,36 +345,36 @@ const portfolio = {
           "tag": "2025 · 荔枝墩 IP / 社交海报 / 一日店长",
           "images": [
             {
-              "src": "/case-assets/work/pdf-221.jpeg",
-              "thumb": "/case-assets/work/pdf-221.jpeg",
+              "src": "case-assets/work/pdf-221.jpeg",
+              "thumb": "case-assets/work/pdf-221.jpeg",
               "label": "全运会活动主 KV",
               "w": 902,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-222.jpeg",
-              "thumb": "/case-assets/work/pdf-222.jpeg",
+              "src": "case-assets/work/pdf-222.jpeg",
+              "thumb": "case-assets/work/pdf-222.jpeg",
               "label": "小红书推广海报一",
               "w": 957,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-223.jpeg",
-              "thumb": "/case-assets/work/pdf-223.jpeg",
+              "src": "case-assets/work/pdf-223.jpeg",
+              "thumb": "case-assets/work/pdf-223.jpeg",
               "label": "小红书推广海报二",
               "w": 957,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-224.jpeg",
-              "thumb": "/case-assets/work/pdf-224.jpeg",
+              "src": "case-assets/work/pdf-224.jpeg",
+              "thumb": "case-assets/work/pdf-224.jpeg",
               "label": "一日店长海报",
               "w": 959,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-225.jpeg",
-              "thumb": "/case-assets/work/pdf-225.jpeg",
+              "src": "case-assets/work/pdf-225.jpeg",
+              "thumb": "case-assets/work/pdf-225.jpeg",
               "label": "门店物料实拍",
               "w": 1280,
               "h": 997
@@ -397,7 +397,7 @@ const portfolio = {
               "以荔枝墩和运动线条建立主题，小红书海报突出传播信息，一日店长物料呈现到店事项。"
             ]
           ],
-          "caseUrl": "/projects/guangzhou-games/"
+          "caseUrl": "projects/guangzhou-games/"
         },
         {
           "id": "seven-days",
@@ -406,22 +406,22 @@ const portfolio = {
           "desc": "将七天开业优惠整理为清晰的视觉日程。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-186.jpeg",
-              "thumb": "/case-assets/work/pdf-186.jpeg",
+              "src": "case-assets/work/pdf-186.jpeg",
+              "thumb": "case-assets/work/pdf-186.jpeg",
               "label": "开业活动主 KV",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-187.png",
-              "thumb": "/case-assets/work/pdf-187.png",
+              "src": "case-assets/work/pdf-187.png",
+              "thumb": "case-assets/work/pdf-187.png",
               "label": "可撕优惠券",
               "w": 726,
               "h": 1022
             },
             {
-              "src": "/case-assets/work/pdf-189.png",
-              "thumb": "/case-assets/work/pdf-189.png",
+              "src": "case-assets/work/pdf-189.png",
+              "thumb": "case-assets/work/pdf-189.png",
               "label": "线下活动盲盒墙",
               "w": 657,
               "h": 1305
@@ -438,7 +438,7 @@ const portfolio = {
               "按日期编排优惠，以墩墩鸡动作区分主题，将总览、领取与互动分配给不同物料。"
             ]
           ],
-          "caseUrl": "/projects/store-opening/"
+          "caseUrl": "projects/store-opening/"
         },
         {
           "id": "nadam",
@@ -447,29 +447,29 @@ const portfolio = {
           "desc": "以草原节庆视觉统一推文、领券与门店互动。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-197.png",
-              "thumb": "/case-assets/work/pdf-197.png",
+              "src": "case-assets/work/pdf-197.png",
+              "thumb": "case-assets/work/pdf-197.png",
               "label": "那达慕活动主 KV",
               "w": 716,
               "h": 1022
             },
             {
-              "src": "/case-assets/work/pdf-198.jpeg",
-              "thumb": "/case-assets/work/pdf-198.jpeg",
+              "src": "case-assets/work/pdf-198.jpeg",
+              "thumb": "case-assets/work/pdf-198.jpeg",
               "label": "线上领券页",
               "w": 750,
               "h": 973
             },
             {
-              "src": "/case-assets/work/pdf-200.jpeg",
-              "thumb": "/case-assets/work/pdf-200.jpeg",
+              "src": "case-assets/work/pdf-200.jpeg",
+              "thumb": "case-assets/work/pdf-200.jpeg",
               "label": "门店线下互动打卡",
               "w": 1280,
               "h": 960
             },
             {
-              "src": "/case-assets/work/pdf-250.jpeg",
-              "thumb": "/case-assets/work/pdf-250-preview.webp",
+              "src": "case-assets/work/pdf-250.jpeg",
+              "thumb": "case-assets/work/pdf-250-preview.webp",
               "label": "内蒙古那达慕",
               "w": 679,
               "h": 950
@@ -492,7 +492,7 @@ const portfolio = {
               "提取草原和弓箭元素，用同一视觉识别贯穿推文、领券页和打卡点。"
             ]
           ],
-          "caseUrl": "/projects/naadam/"
+          "caseUrl": "projects/naadam/"
         },
         {
           "id": "sichuan",
@@ -501,50 +501,50 @@ const portfolio = {
           "tag": "2025 · 地域活动主 KV / 麻将赠品 / IP 黄金贴",
           "images": [
             {
-              "src": "/case-assets/work/pdf-205.jpeg",
-              "thumb": "/case-assets/work/pdf-205.jpeg",
+              "src": "case-assets/work/pdf-205.jpeg",
+              "thumb": "case-assets/work/pdf-205.jpeg",
               "label": "四川麻将节主 KV",
               "w": 902,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-209.jpeg",
-              "thumb": "/case-assets/work/pdf-209.jpeg",
+              "src": "case-assets/work/pdf-209.jpeg",
+              "thumb": "case-assets/work/pdf-209.jpeg",
               "label": "麻将盒与牌组",
               "w": 1274,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-304.jpeg",
-              "thumb": "/case-assets/work/pdf-304.jpeg",
+              "src": "case-assets/work/pdf-304.jpeg",
+              "thumb": "case-assets/work/pdf-304.jpeg",
               "label": "麻将盒实物",
               "w": 1080,
               "h": 1440
             },
             {
-              "src": "/case-assets/work/pdf-206.jpeg",
-              "thumb": "/case-assets/work/pdf-206.jpeg",
+              "src": "case-assets/work/pdf-206.jpeg",
+              "thumb": "case-assets/work/pdf-206.jpeg",
               "label": "墩墩鸡小麻将",
               "w": 1080,
               "h": 1440
             },
             {
-              "src": "/case-assets/work/pdf-306.png",
-              "thumb": "/case-assets/work/pdf-306.png",
+              "src": "case-assets/work/pdf-306.png",
+              "thumb": "case-assets/work/pdf-306.png",
               "label": "墩墩鸡黄金贴正反面",
               "w": 1751,
               "h": 998
             },
             {
-              "src": "/case-assets/work/pdf-210.jpeg",
-              "thumb": "/case-assets/work/pdf-210.jpeg",
+              "src": "case-assets/work/pdf-210.jpeg",
+              "thumb": "case-assets/work/pdf-210.jpeg",
               "label": "墩墩鸡黄金贴实拍",
               "w": 960,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-251.jpeg",
-              "thumb": "/case-assets/work/pdf-251-preview.webp",
+              "src": "case-assets/work/pdf-251.jpeg",
+              "thumb": "case-assets/work/pdf-251-preview.webp",
               "label": "四川麻将节",
               "w": 679,
               "h": 950
@@ -567,7 +567,7 @@ const portfolio = {
               "以牌面和墩墩鸡统一规则视觉与赠品样式，在推文中分段说明门店玩法。"
             ]
           ],
-          "caseUrl": "/projects/sichuan-mahjong/"
+          "caseUrl": "projects/sichuan-mahjong/"
         }
       ],
       "deck": true
@@ -585,50 +585,50 @@ const portfolio = {
           "desc": "以红黑视觉体系串联主宣、主题店导览与活动权益。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1112.jpeg",
-              "thumb": "/case-assets/work/pdf-1112.jpeg",
+              "src": "case-assets/work/pdf-1112.jpeg",
+              "thumb": "case-assets/work/pdf-1112.jpeg",
               "label": "主题店主宣",
               "w": 449,
               "h": 601
             },
             {
-              "src": "/case-assets/work/pdf-1113.jpeg",
-              "thumb": "/case-assets/work/pdf-1113.jpeg",
+              "src": "case-assets/work/pdf-1113.jpeg",
+              "thumb": "case-assets/work/pdf-1113.jpeg",
               "label": "主题店导览",
               "w": 449,
               "h": 601
             },
             {
-              "src": "/case-assets/work/pdf-1114.jpeg",
-              "thumb": "/case-assets/work/pdf-1114.jpeg",
+              "src": "case-assets/work/pdf-1114.jpeg",
+              "thumb": "case-assets/work/pdf-1114.jpeg",
               "label": "专属活动介绍",
               "w": 449,
               "h": 601
             },
             {
-              "src": "/case-assets/work/pdf-1115.jpeg",
-              "thumb": "/case-assets/work/pdf-1115.jpeg",
+              "src": "case-assets/work/pdf-1115.jpeg",
+              "thumb": "case-assets/work/pdf-1115.jpeg",
               "label": "参与门店清单",
               "w": 449,
               "h": 601
             },
             {
-              "src": "/case-assets/work/pdf-1116.jpeg",
-              "thumb": "/case-assets/work/pdf-1116-preview.webp",
+              "src": "case-assets/work/pdf-1116.jpeg",
+              "thumb": "case-assets/work/pdf-1116-preview.webp",
               "label": "完整宣发长图",
               "w": 157,
               "h": 220
             },
             {
-              "src": "/case-assets/work/pdf-1119.jpeg",
-              "thumb": "/case-assets/work/pdf-1119.jpeg",
+              "src": "case-assets/work/pdf-1119.jpeg",
+              "thumb": "case-assets/work/pdf-1119.jpeg",
               "label": "官方笔记封面",
               "w": 445,
               "h": 677
             },
             {
-              "src": "/case-assets/work/pdf-1120.jpeg",
-              "thumb": "/case-assets/work/pdf-1120.jpeg",
+              "src": "case-assets/work/pdf-1120.jpeg",
+              "thumb": "case-assets/work/pdf-1120.jpeg",
               "label": "官方笔记详情与评论",
               "w": 812,
               "h": 734
@@ -659,7 +659,7 @@ const portfolio = {
               "以红黑配色建立识别，将店内场景、活动和门店清单分为独立信息模块。"
             ]
           ],
-          "caseUrl": "/projects/jennie-ruby/"
+          "caseUrl": "projects/jennie-ruby/"
         },
         {
           "id": "honor",
@@ -668,127 +668,127 @@ const portfolio = {
           "desc": "统一联名宣发、门店促销与抽奖界面的视觉识别。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1124.jpeg",
-              "thumb": "/case-assets/work/pdf-1124.jpeg",
+              "src": "case-assets/work/pdf-1124.jpeg",
+              "thumb": "case-assets/work/pdf-1124.jpeg",
               "label": "联名预热画面",
               "w": 367,
               "h": 491
             },
             {
-              "src": "/case-assets/work/pdf-1123.jpeg",
-              "thumb": "/case-assets/work/pdf-1123.jpeg",
+              "src": "case-assets/work/pdf-1123.jpeg",
+              "thumb": "case-assets/work/pdf-1123.jpeg",
               "label": "上线预告",
               "w": 367,
               "h": 491
             },
             {
-              "src": "/case-assets/work/pdf-1125.jpeg",
-              "thumb": "/case-assets/work/pdf-1125.jpeg",
+              "src": "case-assets/work/pdf-1125.jpeg",
+              "thumb": "case-assets/work/pdf-1125.jpeg",
               "label": "产品总览",
               "w": 367,
               "h": 491
             },
             {
-              "src": "/case-assets/work/pdf-1126.jpeg",
-              "thumb": "/case-assets/work/pdf-1126.jpeg",
+              "src": "case-assets/work/pdf-1126.jpeg",
+              "thumb": "case-assets/work/pdf-1126.jpeg",
               "label": "打卡点宣传图",
               "w": 367,
               "h": 491
             },
             {
-              "src": "/case-assets/work/pdf-1127.jpeg",
-              "thumb": "/case-assets/work/pdf-1127.jpeg",
+              "src": "case-assets/work/pdf-1127.jpeg",
+              "thumb": "case-assets/work/pdf-1127.jpeg",
               "label": "参与门店清单",
               "w": 367,
               "h": 491
             },
             {
-              "src": "/case-assets/work/pdf-1128.jpeg",
-              "thumb": "/case-assets/work/pdf-1128.jpeg",
+              "src": "case-assets/work/pdf-1128.jpeg",
+              "thumb": "case-assets/work/pdf-1128.jpeg",
               "label": "门店 A5 POP",
               "w": 346,
               "h": 491
             },
             {
-              "src": "/case-assets/work/pdf-1131.jpeg",
-              "thumb": "/case-assets/work/pdf-1131-preview.webp",
+              "src": "case-assets/work/pdf-1131.jpeg",
+              "thumb": "case-assets/work/pdf-1131-preview.webp",
               "label": "完整抽奖页",
               "w": 231,
               "h": 323
             },
             {
-              "src": "/case-assets/work/pdf-1132.jpeg",
-              "thumb": "/case-assets/work/pdf-1132.jpeg",
+              "src": "case-assets/work/pdf-1132.jpeg",
+              "thumb": "case-assets/work/pdf-1132.jpeg",
               "label": "抽奖主画面",
               "w": 330,
               "h": 459
             },
             {
-              "src": "/case-assets/work/pdf-1133.jpeg",
-              "thumb": "/case-assets/work/pdf-1133.jpeg",
+              "src": "case-assets/work/pdf-1133.jpeg",
+              "thumb": "case-assets/work/pdf-1133.jpeg",
               "label": "奖品池",
               "w": 296,
               "h": 459
             },
             {
-              "src": "/case-assets/work/pdf-1134.jpeg",
-              "thumb": "/case-assets/work/pdf-1134-preview.webp",
+              "src": "case-assets/work/pdf-1134.jpeg",
+              "thumb": "case-assets/work/pdf-1134-preview.webp",
               "label": "兑奖指引",
               "w": 104,
               "h": 146
             },
             {
-              "src": "/case-assets/work/pdf-1135.jpeg",
-              "thumb": "/case-assets/work/pdf-1135.jpeg",
+              "src": "case-assets/work/pdf-1135.jpeg",
+              "thumb": "case-assets/work/pdf-1135.jpeg",
               "label": "开盒前",
               "w": 480,
               "h": 520
             },
             {
-              "src": "/case-assets/work/pdf-1136.jpeg",
-              "thumb": "/case-assets/work/pdf-1136.jpeg",
+              "src": "case-assets/work/pdf-1136.jpeg",
+              "thumb": "case-assets/work/pdf-1136.jpeg",
               "label": "开盒后",
               "w": 480,
               "h": 520
             },
             {
-              "src": "/case-assets/work/pdf-1137.jpeg",
-              "thumb": "/case-assets/work/pdf-1137.jpeg",
+              "src": "case-assets/work/pdf-1137.jpeg",
+              "thumb": "case-assets/work/pdf-1137.jpeg",
               "label": "奖品图",
               "w": 412,
               "h": 412
             },
             {
-              "src": "/case-assets/work/pdf-1138.png",
-              "thumb": "/case-assets/work/pdf-1138.png",
+              "src": "case-assets/work/pdf-1138.png",
+              "thumb": "case-assets/work/pdf-1138.png",
               "label": "活动未开始",
               "w": 332,
               "h": 61
             },
             {
-              "src": "/case-assets/work/pdf-1139.jpeg",
-              "thumb": "/case-assets/work/pdf-1139.jpeg",
+              "src": "case-assets/work/pdf-1139.jpeg",
+              "thumb": "case-assets/work/pdf-1139.jpeg",
               "label": "注册",
               "w": 332,
               "h": 61
             },
             {
-              "src": "/case-assets/work/pdf-1140.png",
-              "thumb": "/case-assets/work/pdf-1140.png",
+              "src": "case-assets/work/pdf-1140.png",
+              "thumb": "case-assets/work/pdf-1140.png",
               "label": "抽奖",
               "w": 332,
               "h": 61
             },
             {
-              "src": "/case-assets/work/pdf-1141.png",
-              "thumb": "/case-assets/work/pdf-1141.png",
+              "src": "case-assets/work/pdf-1141.png",
+              "thumb": "case-assets/work/pdf-1141.png",
               "label": "活动结束",
               "w": 332,
               "h": 61
             },
             {
-              "src": "/case-assets/work/pdf-1144.jpeg",
-              "thumb": "/case-assets/work/pdf-1144.jpeg",
+              "src": "case-assets/work/pdf-1144.jpeg",
+              "thumb": "case-assets/work/pdf-1144.jpeg",
               "label": "官方笔记详情与评论",
               "w": 960,
               "h": 881
@@ -819,7 +819,7 @@ const portfolio = {
               "将商品、门店与参与规则分开呈现；按抽奖进度设计开盒反馈及状态素材。"
             ]
           ],
-          "caseUrl": "/projects/honor-of-kings/"
+          "caseUrl": "projects/honor-of-kings/"
         },
         {
           "id": "monmon",
@@ -828,57 +828,57 @@ const portfolio = {
           "desc": "以农场主题统一开售预告、商品展示和门店满赠。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1147.jpeg",
-              "thumb": "/case-assets/work/pdf-1147.jpeg",
+              "src": "case-assets/work/pdf-1147.jpeg",
+              "thumb": "case-assets/work/pdf-1147.jpeg",
               "label": "系列上新主宣",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1148.jpeg",
-              "thumb": "/case-assets/work/pdf-1148.jpeg",
+              "src": "case-assets/work/pdf-1148.jpeg",
+              "thumb": "case-assets/work/pdf-1148.jpeg",
               "label": "产品总览",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1149.jpeg",
-              "thumb": "/case-assets/work/pdf-1149.jpeg",
+              "src": "case-assets/work/pdf-1149.jpeg",
+              "thumb": "case-assets/work/pdf-1149.jpeg",
               "label": "系列商品",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1150.jpeg",
-              "thumb": "/case-assets/work/pdf-1150.jpeg",
+              "src": "case-assets/work/pdf-1150.jpeg",
+              "thumb": "case-assets/work/pdf-1150.jpeg",
               "label": "限购海报",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1151.jpeg",
-              "thumb": "/case-assets/work/pdf-1151.jpeg",
+              "src": "case-assets/work/pdf-1151.jpeg",
+              "thumb": "case-assets/work/pdf-1151.jpeg",
               "label": "萌趣趴扎堆活动",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1152.jpeg",
-              "thumb": "/case-assets/work/pdf-1152.jpeg",
+              "src": "case-assets/work/pdf-1152.jpeg",
+              "thumb": "case-assets/work/pdf-1152.jpeg",
               "label": "满赠活动",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1153.jpeg",
-              "thumb": "/case-assets/work/pdf-1153.jpeg",
+              "src": "case-assets/work/pdf-1153.jpeg",
+              "thumb": "case-assets/work/pdf-1153.jpeg",
               "label": "参与门店",
               "w": 319,
               "h": 427
             },
             {
-              "src": "/case-assets/work/pdf-1156.jpeg",
-              "thumb": "/case-assets/work/pdf-1156.jpeg",
+              "src": "case-assets/work/pdf-1156.jpeg",
+              "thumb": "case-assets/work/pdf-1156.jpeg",
               "label": "满赠发布与笔记反馈",
               "w": 973,
               "h": 881
@@ -909,7 +909,7 @@ const portfolio = {
               "以农场主题建立统一配色和版心，分别编排商品、权益和参与门店。"
             ]
           ],
-          "caseUrl": "/projects/mon-mon-farm/"
+          "caseUrl": "projects/mon-mon-farm/"
         },
         {
           "id": "wizard",
@@ -918,50 +918,50 @@ const portfolio = {
           "desc": "将 2025 年上新推文和 2026 年宣发物料归入同一联名案例。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1159.jpeg",
-              "thumb": "/case-assets/work/pdf-1159.jpeg",
+              "src": "case-assets/work/pdf-1159.jpeg",
+              "thumb": "case-assets/work/pdf-1159.jpeg",
               "label": "上市主宣",
               "w": 368,
               "h": 492
             },
             {
-              "src": "/case-assets/work/pdf-260.jpeg",
-              "thumb": "/case-assets/work/pdf-260-preview.webp",
+              "src": "case-assets/work/pdf-260.jpeg",
+              "thumb": "case-assets/work/pdf-260-preview.webp",
               "label": "哈利波特上新推文",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-1161.jpeg",
-              "thumb": "/case-assets/work/pdf-1161.jpeg",
+              "src": "case-assets/work/pdf-1161.jpeg",
+              "thumb": "case-assets/work/pdf-1161.jpeg",
               "label": "门店信息配图",
               "w": 368,
               "h": 492
             },
             {
-              "src": "/case-assets/work/pdf-1162.jpeg",
-              "thumb": "/case-assets/work/pdf-1162.jpeg",
+              "src": "case-assets/work/pdf-1162.jpeg",
+              "thumb": "case-assets/work/pdf-1162.jpeg",
               "label": "活动权益",
               "w": 368,
               "h": 492
             },
             {
-              "src": "/case-assets/work/pdf-1163.jpeg",
-              "thumb": "/case-assets/work/pdf-1163.jpeg",
+              "src": "case-assets/work/pdf-1163.jpeg",
+              "thumb": "case-assets/work/pdf-1163.jpeg",
               "label": "畅玩门店",
               "w": 368,
               "h": 492
             },
             {
-              "src": "/case-assets/work/pdf-1164.jpeg",
-              "thumb": "/case-assets/work/pdf-1164.jpeg",
+              "src": "case-assets/work/pdf-1164.jpeg",
+              "thumb": "case-assets/work/pdf-1164.jpeg",
               "label": "上新门店清单",
               "w": 368,
               "h": 492
             }
           ],
           "color": "#dce2ea",
-          "caseUrl": "/projects/harry-potter/"
+          "caseUrl": "projects/harry-potter/"
         },
         {
           "id": "onmyoji",
@@ -970,50 +970,50 @@ const portfolio = {
           "desc": "让线上抽奖流程和横版门店客显使用同一套联名视觉。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1167.jpeg",
-              "thumb": "/case-assets/work/pdf-1167.jpeg",
+              "src": "case-assets/work/pdf-1167.jpeg",
+              "thumb": "case-assets/work/pdf-1167.jpeg",
               "label": "抽奖页示例",
               "w": 333,
               "h": 719
             },
             {
-              "src": "/case-assets/work/pdf-1171.jpeg",
-              "thumb": "/case-assets/work/pdf-1171.jpeg",
+              "src": "case-assets/work/pdf-1171.jpeg",
+              "thumb": "case-assets/work/pdf-1171.jpeg",
               "label": "横版门店客显",
               "w": 666,
               "h": 333
             },
             {
-              "src": "/case-assets/work/pdf-1168.jpeg",
-              "thumb": "/case-assets/work/pdf-1168.jpeg",
+              "src": "case-assets/work/pdf-1168.jpeg",
+              "thumb": "case-assets/work/pdf-1168.jpeg",
               "label": "开盒前",
               "w": 284,
               "h": 308
             },
             {
-              "src": "/case-assets/work/pdf-1169.jpeg",
-              "thumb": "/case-assets/work/pdf-1169.jpeg",
+              "src": "case-assets/work/pdf-1169.jpeg",
+              "thumb": "case-assets/work/pdf-1169.jpeg",
               "label": "开盒后",
               "w": 284,
               "h": 308
             },
             {
-              "src": "/case-assets/work/pdf-1170.jpeg",
-              "thumb": "/case-assets/work/pdf-1170.jpeg",
+              "src": "case-assets/work/pdf-1170.jpeg",
+              "thumb": "case-assets/work/pdf-1170.jpeg",
               "label": "奖品池",
               "w": 372,
               "h": 308
             },
             {
-              "src": "/case-assets/work/pdf-1172.jpeg",
-              "thumb": "/case-assets/work/pdf-1172.jpeg",
+              "src": "case-assets/work/pdf-1172.jpeg",
+              "thumb": "case-assets/work/pdf-1172.jpeg",
               "label": "分享画面",
               "w": 554,
               "h": 443
             }
           ],
           "color": "#efe3c9",
-          "caseUrl": "/projects/onmyoji/"
+          "caseUrl": "projects/onmyoji/"
         },
         {
           "id": "hunters",
@@ -1022,29 +1022,29 @@ const portfolio = {
           "desc": "以鲜明的角色主视觉统一上市信息与门店清单。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1175.jpeg",
-              "thumb": "/case-assets/work/pdf-1175.jpeg",
+              "src": "case-assets/work/pdf-1175.jpeg",
+              "thumb": "case-assets/work/pdf-1175.jpeg",
               "label": "上市主宣",
               "w": 640,
               "h": 856
             },
             {
-              "src": "/case-assets/work/pdf-1176.jpeg",
-              "thumb": "/case-assets/work/pdf-1176.jpeg",
+              "src": "case-assets/work/pdf-1176.jpeg",
+              "thumb": "case-assets/work/pdf-1176.jpeg",
               "label": "门店清单",
               "w": 640,
               "h": 856
             },
             {
-              "src": "/case-assets/work/pdf-1177.jpeg",
-              "thumb": "/case-assets/work/pdf-1177.jpeg",
+              "src": "case-assets/work/pdf-1177.jpeg",
+              "thumb": "case-assets/work/pdf-1177.jpeg",
               "label": "门店清单续页",
               "w": 640,
               "h": 856
             }
           ],
           "color": "#e4d9ed",
-          "caseUrl": "/projects/demon-hunters/"
+          "caseUrl": "projects/demon-hunters/"
         },
         {
           "id": "bears",
@@ -1053,50 +1053,50 @@ const portfolio = {
           "desc": "以甜品场景组织角色视觉、系列商品与到店信息。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-1180.jpeg",
-              "thumb": "/case-assets/work/pdf-1180.jpeg",
+              "src": "case-assets/work/pdf-1180.jpeg",
+              "thumb": "case-assets/work/pdf-1180.jpeg",
               "label": "甜品系列主宣",
               "w": 375,
               "h": 502
             },
             {
-              "src": "/case-assets/work/pdf-1181.jpeg",
-              "thumb": "/case-assets/work/pdf-1181.jpeg",
+              "src": "case-assets/work/pdf-1181.jpeg",
+              "thumb": "case-assets/work/pdf-1181.jpeg",
               "label": "商品图一",
               "w": 375,
               "h": 502
             },
             {
-              "src": "/case-assets/work/pdf-1182.jpeg",
-              "thumb": "/case-assets/work/pdf-1182.jpeg",
+              "src": "case-assets/work/pdf-1182.jpeg",
+              "thumb": "case-assets/work/pdf-1182.jpeg",
               "label": "商品图二",
               "w": 375,
               "h": 502
             },
             {
-              "src": "/case-assets/work/pdf-1183.jpeg",
-              "thumb": "/case-assets/work/pdf-1183.jpeg",
+              "src": "case-assets/work/pdf-1183.jpeg",
+              "thumb": "case-assets/work/pdf-1183.jpeg",
               "label": "商品图三",
               "w": 375,
               "h": 502
             },
             {
-              "src": "/case-assets/work/pdf-1184.jpeg",
-              "thumb": "/case-assets/work/pdf-1184.jpeg",
+              "src": "case-assets/work/pdf-1184.jpeg",
+              "thumb": "case-assets/work/pdf-1184.jpeg",
               "label": "门店清单",
               "w": 375,
               "h": 502
             },
             {
-              "src": "/case-assets/work/pdf-1185.jpeg",
-              "thumb": "/case-assets/work/pdf-1185.jpeg",
+              "src": "case-assets/work/pdf-1185.jpeg",
+              "thumb": "case-assets/work/pdf-1185.jpeg",
               "label": "门店清单续页",
               "w": 375,
               "h": 502
             }
           ],
           "color": "#f0dfd6",
-          "caseUrl": "/projects/we-bare-bears/"
+          "caseUrl": "projects/we-bare-bears/"
         },
         {
           "id": "ip-extensions",
@@ -1105,36 +1105,36 @@ const portfolio = {
           "desc": "用手写感字形和奶油色建立 Brunch Brother 系列识别，作为后续商品图的统一开篇。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-264.jpeg",
-              "thumb": "/case-assets/work/pdf-264.jpeg",
+              "src": "case-assets/work/pdf-264.jpeg",
+              "thumb": "case-assets/work/pdf-264.jpeg",
               "label": "Brunch Brother · 系列封面",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-267.jpeg",
-              "thumb": "/case-assets/work/pdf-267.jpeg",
+              "src": "case-assets/work/pdf-267.jpeg",
+              "thumb": "case-assets/work/pdf-267.jpeg",
               "label": "Brunch Brother · 产品展示",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-270.jpeg",
-              "thumb": "/case-assets/work/pdf-270.jpeg",
+              "src": "case-assets/work/pdf-270.jpeg",
+              "thumb": "case-assets/work/pdf-270.jpeg",
               "label": "Brunch Brother · 产品详情",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-273.jpeg",
-              "thumb": "/case-assets/work/pdf-273.jpeg",
+              "src": "case-assets/work/pdf-273.jpeg",
+              "thumb": "case-assets/work/pdf-273.jpeg",
               "label": "Brunch Brother · 产品款式",
               "w": 720,
               "h": 1280
             }
           ],
           "color": "#e1e8de",
-          "caseUrl": "/projects/ip-launch/#series"
+          "caseUrl": "projects/ip-launch/#series"
         },
         {
           "id": "seasonal",
@@ -1143,57 +1143,57 @@ const portfolio = {
           "desc": "紫色画面和节日插画先说清万圣节主题，后续商品物料沿用同套视觉。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-265.jpeg",
-              "thumb": "/case-assets/work/pdf-265.jpeg",
+              "src": "case-assets/work/pdf-265.jpeg",
+              "thumb": "case-assets/work/pdf-265.jpeg",
               "label": "万圣节 · 专题封面",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-268.jpeg",
-              "thumb": "/case-assets/work/pdf-268.jpeg",
+              "src": "case-assets/work/pdf-268.jpeg",
+              "thumb": "case-assets/work/pdf-268.jpeg",
               "label": "万圣节 · 商品展示",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-271.jpeg",
-              "thumb": "/case-assets/work/pdf-271.jpeg",
+              "src": "case-assets/work/pdf-271.jpeg",
+              "thumb": "case-assets/work/pdf-271.jpeg",
               "label": "万圣节 · 系列品类",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-274.jpeg",
-              "thumb": "/case-assets/work/pdf-274.jpeg",
+              "src": "case-assets/work/pdf-274.jpeg",
+              "thumb": "case-assets/work/pdf-274.jpeg",
               "label": "万圣节 · 服饰配件",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-277.jpeg",
-              "thumb": "/case-assets/work/pdf-277.jpeg",
+              "src": "case-assets/work/pdf-277.jpeg",
+              "thumb": "case-assets/work/pdf-277.jpeg",
               "label": "新年主题 · 觉醒动物园",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-280.jpeg",
-              "thumb": "/case-assets/work/pdf-280.jpeg",
+              "src": "case-assets/work/pdf-280.jpeg",
+              "thumb": "case-assets/work/pdf-280.jpeg",
               "label": "新年主题 · 新春系列",
               "w": 720,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-282.jpeg",
-              "thumb": "/case-assets/work/pdf-282.jpeg",
+              "src": "case-assets/work/pdf-282.jpeg",
+              "thumb": "case-assets/work/pdf-282.jpeg",
               "label": "新年主题 · 节日好物",
               "w": 720,
               "h": 1280
             }
           ],
           "color": "#e4dbea",
-          "caseUrl": "/projects/ip-launch/#seasonal"
+          "caseUrl": "projects/ip-launch/#seasonal"
         }
       ]
     },
@@ -1210,15 +1210,15 @@ const portfolio = {
           "desc": "六一官媒推文以节日主视觉开启，再用彩色分段依次交代活动与商品。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-231.jpeg",
-              "thumb": "/case-assets/work/pdf-231-preview.webp",
+              "src": "case-assets/work/pdf-231.jpeg",
+              "thumb": "case-assets/work/pdf-231-preview.webp",
               "label": "六一玩趣季 · 官媒推文",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-1210.jpeg",
-              "thumb": "/case-assets/work/pdf-1210.jpeg",
+              "src": "case-assets/work/pdf-1210.jpeg",
+              "thumb": "case-assets/work/pdf-1210.jpeg",
               "label": "官方公众号发布截图",
               "w": 844,
               "h": 386
@@ -1237,7 +1237,7 @@ const portfolio = {
               "按移动阅读顺序编排活动长图与官媒封面"
             ]
           ],
-          "caseUrl": "/projects/campaign-editorial/"
+          "caseUrl": "projects/campaign-editorial/"
         },
         {
           "id": "regional-posts",
@@ -1246,43 +1246,43 @@ const portfolio = {
           "desc": "用柔和配色和春季符号建立复活节氛围，再分段介绍门店内容。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-240.jpeg",
-              "thumb": "/case-assets/work/pdf-240-preview.webp",
+              "src": "case-assets/work/pdf-240.jpeg",
+              "thumb": "case-assets/work/pdf-240-preview.webp",
               "label": "深圳复活节",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-248.jpeg",
-              "thumb": "/case-assets/work/pdf-248-preview.webp",
+              "src": "case-assets/work/pdf-248.jpeg",
+              "thumb": "case-assets/work/pdf-248-preview.webp",
               "label": "广佛龙舟节",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-243.jpeg",
-              "thumb": "/case-assets/work/pdf-243-preview.webp",
+              "src": "case-assets/work/pdf-243.jpeg",
+              "thumb": "case-assets/work/pdf-243-preview.webp",
               "label": "五一开心 FUN 享季 · 蓄水期",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-246.jpeg",
-              "thumb": "/case-assets/work/pdf-246-preview.webp",
+              "src": "case-assets/work/pdf-246.jpeg",
+              "thumb": "case-assets/work/pdf-246-preview.webp",
               "label": "五一开心 FUN 享季 · 爆发期",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-247.jpeg",
-              "thumb": "/case-assets/work/pdf-247-preview.webp",
+              "src": "case-assets/work/pdf-247.jpeg",
+              "thumb": "case-assets/work/pdf-247-preview.webp",
               "label": "上海五五购物节",
               "w": 679,
               "h": 950
             }
           ],
           "color": "#e5ead8",
-          "caseUrl": "/projects/campaign-editorial/#regional-posts"
+          "caseUrl": "projects/campaign-editorial/#regional-posts"
         },
         {
           "id": "ip-posts",
@@ -1291,36 +1291,36 @@ const portfolio = {
           "desc": "沿用方块化图形与色调建立《我的世界》识别，再展开联名新品信息。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-255.jpeg",
-              "thumb": "/case-assets/work/pdf-255-preview.webp",
+              "src": "case-assets/work/pdf-255.jpeg",
+              "thumb": "case-assets/work/pdf-255-preview.webp",
               "label": "《我的世界》大电影联名新品上新",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-257.jpeg",
-              "thumb": "/case-assets/work/pdf-257-preview.webp",
+              "src": "case-assets/work/pdf-257.jpeg",
+              "thumb": "case-assets/work/pdf-257-preview.webp",
               "label": "史迪奇活动",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-258.jpeg",
-              "thumb": "/case-assets/work/pdf-258-preview.webp",
+              "src": "case-assets/work/pdf-258.jpeg",
+              "thumb": "case-assets/work/pdf-258-preview.webp",
               "label": "名创宠物门店活动",
               "w": 679,
               "h": 950
             },
             {
-              "src": "/case-assets/work/pdf-259.jpeg",
-              "thumb": "/case-assets/work/pdf-259-preview.webp",
+              "src": "case-assets/work/pdf-259.jpeg",
+              "thumb": "case-assets/work/pdf-259-preview.webp",
               "label": "520 告白季",
               "w": 679,
               "h": 950
             }
           ],
           "color": "#eddfdb",
-          "caseUrl": "/projects/ip-launch/#ip-posts"
+          "caseUrl": "projects/ip-launch/#ip-posts"
         },
         {
           "id": "peony",
@@ -1329,22 +1329,22 @@ const portfolio = {
           "desc": "统一牡丹节推文、门头与摊车的主题识别。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-285.png",
-              "thumb": "/case-assets/work/pdf-285.png",
+              "src": "case-assets/work/pdf-285.png",
+              "thumb": "case-assets/work/pdf-285.png",
               "label": "牡丹节主题门店 · 门头实拍",
               "w": 750,
               "h": 563
             },
             {
-              "src": "/case-assets/work/pdf-286.jpeg",
-              "thumb": "/case-assets/work/pdf-286.jpeg",
+              "src": "case-assets/work/pdf-286.jpeg",
+              "thumb": "case-assets/work/pdf-286.jpeg",
               "label": "牡丹节主题门店 · 摊车实拍",
               "w": 960,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-242.jpeg",
-              "thumb": "/case-assets/work/pdf-242-preview.webp",
+              "src": "case-assets/work/pdf-242.jpeg",
+              "thumb": "case-assets/work/pdf-242-preview.webp",
               "label": "洛阳牡丹节",
               "w": 679,
               "h": 950
@@ -1361,7 +1361,7 @@ const portfolio = {
               "以牡丹图形统一推文和门店触点，分别调整门头与摊车的图形比例和信息密度。"
             ]
           ],
-          "caseUrl": "/projects/peony-store/"
+          "caseUrl": "projects/peony-store/"
         }
       ]
     },
@@ -1378,8 +1378,8 @@ const portfolio = {
           "desc": "星形种子纸把「许愿」变成能带走的赠品，卡面同时承载周年庆表达。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-292.jpeg",
-              "thumb": "/case-assets/work/pdf-292.jpeg",
+              "src": "case-assets/work/pdf-292.jpeg",
+              "thumb": "case-assets/work/pdf-292.jpeg",
               "label": "种子纸许愿卡实物",
               "w": 1080,
               "h": 1440
@@ -1402,7 +1402,7 @@ const portfolio = {
               "将周年庆许愿主题转化为可种植的星形种子纸"
             ]
           ],
-          "caseUrl": "/projects/campaign-gifts/#seed"
+          "caseUrl": "projects/campaign-gifts/#seed"
         },
         {
           "id": "gary",
@@ -1411,22 +1411,22 @@ const portfolio = {
           "desc": "实物近景展示 Gary 的角色比例、面部特征和毛绒质感。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-295.jpeg",
-              "thumb": "/case-assets/work/pdf-295.jpeg",
+              "src": "case-assets/work/pdf-295.jpeg",
+              "thumb": "case-assets/work/pdf-295.jpeg",
               "label": "Gary 造型围巾实物",
               "w": 960,
               "h": 1280
             },
             {
-              "src": "/case-assets/work/pdf-296.png",
-              "thumb": "/case-assets/work/pdf-296.png",
+              "src": "case-assets/work/pdf-296.png",
+              "thumb": "case-assets/work/pdf-296.png",
               "label": "社交平台内容示例",
               "w": 750,
               "h": 1429
             },
             {
-              "src": "/case-assets/work/pdf-297.png",
-              "thumb": "/case-assets/work/pdf-297.png",
+              "src": "case-assets/work/pdf-297.png",
+              "thumb": "case-assets/work/pdf-297.png",
               "label": "话题传播内容汇总",
               "w": 1280,
               "h": 1074
@@ -1453,7 +1453,7 @@ const portfolio = {
               "将 Gary 的角色识别融入店内活动赠品"
             ]
           ],
-          "caseUrl": "/projects/campaign-gifts/#gary"
+          "caseUrl": "projects/campaign-gifts/#gary"
         },
         {
           "id": "packaging",
@@ -1462,15 +1462,15 @@ const portfolio = {
           "desc": "盒面用品牌红与金色利益文案建立活动识别，中部保留金元宝造型贴窗。",
           "images": [
             {
-              "src": "/case-assets/work/pdf-299.jpeg",
-              "thumb": "/case-assets/work/pdf-299.jpeg",
+              "src": "case-assets/work/pdf-299.jpeg",
+              "thumb": "case-assets/work/pdf-299.jpeg",
               "label": "金元宝包装顶面",
               "w": 1122,
               "h": 1020
             },
             {
-              "src": "/case-assets/work/pdf-300.jpeg",
-              "thumb": "/case-assets/work/pdf-300.jpeg",
+              "src": "case-assets/work/pdf-300.jpeg",
+              "thumb": "case-assets/work/pdf-300.jpeg",
               "label": "金元宝包装立面",
               "w": 1280,
               "h": 1209
@@ -1493,7 +1493,7 @@ const portfolio = {
               "金元宝包装、麻将外盒、黄金贴稿件与实物"
             ]
           ],
-          "caseUrl": "/projects/campaign-gifts/#packaging"
+          "caseUrl": "projects/campaign-gifts/#packaging"
         }
       ]
     }
@@ -1709,7 +1709,7 @@ const portfolio = {
           "花海场景、拍照机界面、卡片、贴纸与纸袋"
         ]
       ],
-      "caseUrl": "/projects/nuomi/"
+      "caseUrl": "projects/nuomi/"
     },
     {
       "id": "maido",
@@ -1903,7 +1903,7 @@ const portfolio = {
         }
       ],
       "color": "#e6e3cc",
-      "caseUrl": "/projects/maido/"
+      "caseUrl": "projects/maido/"
     },
     {
       "id": "zootopia",
@@ -1985,7 +1985,7 @@ const portfolio = {
         }
       ],
       "color": "#efdfca",
-      "caseUrl": "/projects/zootopia/"
+      "caseUrl": "projects/zootopia/"
     },
     {
       "id": "identity",
@@ -2243,7 +2243,7 @@ const portfolio = {
         }
       ],
       "color": "#e1e8e7",
-      "caseUrl": "/projects/identity/"
+      "caseUrl": "projects/identity/"
     },
     {
       "id": "inflatables",
@@ -2429,7 +2429,7 @@ const portfolio = {
         }
       ],
       "color": "#ebe1d2",
-      "caseUrl": "/projects/inflatables/",
+      "caseUrl": "projects/inflatables/",
       "coverIndex": 2
     },
     {
@@ -2510,7 +2510,7 @@ const portfolio = {
           "根据点位和场地高度适配装置结构"
         ]
       ],
-      "caseUrl": "/projects/bag/"
+      "caseUrl": "projects/bag/"
     },
     {
       "id": "monchhichi",
@@ -2569,7 +2569,7 @@ const portfolio = {
         }
       ],
       "color": "#ebe5ca",
-      "caseUrl": "/projects/monchhichi/"
+      "caseUrl": "projects/monchhichi/"
     },
     {
       "id": "digimon",
@@ -2652,7 +2652,7 @@ const portfolio = {
           "立柱、展柜、屏幕、收银台与拍照物料"
         ]
       ],
-      "caseUrl": "/projects/digimon/"
+      "caseUrl": "projects/digimon/"
     }
   ],
   "openings": [
@@ -2751,7 +2751,7 @@ const portfolio = {
         }
       ],
       "color": "#e9dcea",
-      "caseUrl": "/projects/hefei/"
+      "caseUrl": "projects/hefei/"
     },
     {
       "id": "zhengzhou-friends",
@@ -2856,7 +2856,7 @@ const portfolio = {
         }
       ],
       "color": "#dfebd1",
-      "caseUrl": "/projects/zhengzhou-friends/"
+      "caseUrl": "projects/zhengzhou-friends/"
     },
     {
       "id": "zhengzhou-land",
@@ -2953,7 +2953,7 @@ const portfolio = {
         }
       ],
       "color": "#dce7ee",
-      "caseUrl": "/projects/zhengzhou-land/"
+      "caseUrl": "projects/zhengzhou-land/"
     },
     {
       "id": "wuhan",
@@ -3106,7 +3106,7 @@ const portfolio = {
         }
       ],
       "color": "#dcebdc",
-      "caseUrl": "/projects/wuhan/"
+      "caseUrl": "projects/wuhan/"
     },
     {
       "id": "changchun",
@@ -3147,7 +3147,7 @@ const portfolio = {
         }
       ],
       "color": "#eddbcf",
-      "caseUrl": "/projects/changchun/"
+      "caseUrl": "projects/changchun/"
     },
     {
       "id": "dandong",
@@ -3237,7 +3237,7 @@ const portfolio = {
         }
       ],
       "color": "#dbe2ee",
-      "caseUrl": "/projects/dandong/"
+      "caseUrl": "projects/dandong/"
     },
     {
       "id": "beijing",
@@ -3270,7 +3270,7 @@ const portfolio = {
         }
       ],
       "color": "#ead8ce",
-      "caseUrl": "/projects/beijing/"
+      "caseUrl": "projects/beijing/"
     }
   ],
   "archive": [
@@ -3323,7 +3323,7 @@ const portfolio = {
           "从图标规范、信息架构到高保真页面"
         ]
       ],
-      "caseUrl": "/projects/canton/"
+      "caseUrl": "projects/canton/"
     },
     {
       "id": "ubr",
@@ -3350,7 +3350,7 @@ const portfolio = {
           "与产品和开发一起迭代布局、图标及配色"
         ]
       ],
-      "caseUrl": "/projects/ubr/"
+      "caseUrl": "projects/ubr/"
     },
     {
       "id": "egg",
@@ -3375,7 +3375,7 @@ const portfolio = {
         }
       ],
       "color": "#e1e7d9",
-      "caseUrl": "/projects/egg/"
+      "caseUrl": "projects/egg/"
     },
     {
       "id": "xunfeng",
@@ -3400,7 +3400,7 @@ const portfolio = {
         }
       ],
       "color": "#e9dfcf",
-      "caseUrl": "/projects/xunfeng/"
+      "caseUrl": "projects/xunfeng/"
     },
     {
       "id": "warmth",
@@ -3451,7 +3451,7 @@ const portfolio = {
           "机身结构、界面和外观效果图"
         ]
       ],
-      "caseUrl": "/projects/warmth/"
+      "caseUrl": "projects/warmth/"
     }
   ],
   "archiveGroups": [

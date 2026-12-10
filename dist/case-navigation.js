@@ -7,7 +7,7 @@ const homeSections = new Set([
 ]);
 
 if (homeSections.has(returnSection)) {
-  const destination = new URL('/', window.location.origin);
+  const destination = new URL('./', document.currentScript.src);
   destination.hash = returnSection;
   if (projectFocus && !['approach', 'impact', 'collaboration'].includes(returnSection)) {
     destination.searchParams.set('focus', projectFocus);
